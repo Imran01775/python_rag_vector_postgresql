@@ -9,9 +9,8 @@ class LLMService:
         Question:
         {question}
         """
-        
         client = OpenAI(
-            
+
             base_url="https://api.groq.com/openai/v1"
         )
         
